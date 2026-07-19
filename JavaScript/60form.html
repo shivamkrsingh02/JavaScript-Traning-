@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#">
+        <input type="number" name="a" id="num1" placeholder="Enter a number">
+         <input type="number" name="b" id="num2" placeholder="Enter another number">
+         <button onclick="calculateSum()" type="submit">submit</button>
+         <div id="id"></div>
+    </form>
+    <script>
+        function calculateSum(){
+            const num1=Number(document.getElementById('num1')).value;
+            const num2=Number(document.getElementById('num2')).value;
+            if(num1+num2==11){
+                 alert("The sum is 11");
+            } else {
+            alert("The sum is not 11");
+            }
+        }
+    </script>
+</body>
+</html>
